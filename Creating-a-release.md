@@ -1,10 +1,7 @@
-Circle CI, Github PR, Semantic Versioning... what do you do? 
+When you are ready to release a new version of `rivet-react`, follow these instructions to make sure that Circle CI, Github PR, and Semantic Versioning all work together.
 
-This wiki will help guide you through the process of creating a new release.
-
-1. do the thing
-1. review the thing
-1. commit the thing
-1. release the thing
-
-**Note:** semantic versioning cannot publish packages from a pull request. Must be done manually.
+1. on `develop` bump the version in `package.json` to the next minor version (semantic version will ignore this but it's an important step to trigger Semantic Versioning)
+1. create a pull request from `develop` into `master`
+1. let others review and approve the pull request
+1. merge (using merge and commit so that semantic versioning can use the commit log to determine the version)
+1. merge `master` back into `develop`
