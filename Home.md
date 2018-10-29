@@ -1,1 +1,1 @@
-Welcome to the rivet-react wiki!
+Some internal documents for the maintenance and deployment of the `rivet-react` package.
